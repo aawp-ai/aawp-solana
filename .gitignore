@@ -2,3 +2,7 @@ target/
 node_modules/
 test-ledger/
 Cargo.lock.v4.bak
+
+# keypairs
+keypair*.json
+*-keypair.json
