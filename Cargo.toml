@@ -1,0 +1,8 @@
+[workspace]
+members = ["programs/aawp-solana"]
+resolver = "2"
+
+[workspace.metadata.anchor]
+[profile.release]
+overflow-checks = true
+lto = "fat"
